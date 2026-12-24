@@ -1,0 +1,21 @@
+session_name,date,topics
+Python Decorators Deep Dive,2025-01-20,python|decorators
+Docker Container Setup,2025-01-21,docker|deployment
+ML Basics: Train Test Split,2025-01-22,ml|python
+Debugging a Recursion Error,2025-01-23,debugging|python
+Flask API Routing,2025-01-24,flask|api
+Git Merge Conflicts,2025-01-25,git|debugging
+Pandas Data Cleaning,2025-01-26,pandas|data-cleaning
+SQLite Queries,2025-01-27,sql|data-cleaning
+Neural Network Overfitting,2025-01-28,neural-network|ml
+Error Handling with try except,2025-01-29,error-handling|python
+Unit Testing Basics,2025-01-30,testing|python
+API Authentication,2025-01-31,api|flask
+Docker Compose,2025-02-01,docker|deployment
+Feature Engineering,2025-02-02,ml|data-cleaning|pandas
+Git Branching Strategy,2025-02-03,git
+SQL Joins,2025-02-04,sql
+Model Evaluation Metrics,2025-02-05,ml|testing
+Flask Templates,2025-02-06,flask
+Pandas GroupBy,2025-02-07,pandas|data-cleaning
+Deploying with Docker,2025-02-08,docker|deployment|flask

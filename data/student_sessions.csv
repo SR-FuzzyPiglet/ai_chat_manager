@@ -1,0 +1,9 @@
+session_name,date,topics
+My First Python Script,2025-02-09,python
+Fixing a KeyError,2025-02-10,debugging|error-handling
+Setting Up VS Code,2025-02-11,git
+Reading CSV Files,2025-02-12,pandas|python
+Training My First Model,2025-02-13,ml|neural-network
+Connecting to SQLite,2025-02-14,sql|python
+Writing Tests,2025-02-15,testing
+Building a Flask App,2025-02-16,flask|api|deployment

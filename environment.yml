@@ -1,0 +1,10 @@
+name: chat_manager
+channels:
+  - defaults
+dependencies:
+  - python=3.11
+  - pandas
+  - scikit-learn
+  - joblib
+  - flask
+  - sqlalchemy

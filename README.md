@@ -18,7 +18,7 @@ This project is being developed as part of the Python & AI Fundamentals course. 
 
 ## Environment Setup
 
-- Python: 3.11
+- Python: 3.14
 - Environment: chat_manager (conda)
 - Editor: VS Code
 
@@ -38,10 +38,10 @@ ai_chat_manager/
 
 - [x] Week 1: Design document and requirements
 - [x] Week 2: Environment setup
-- [ ] Week 3: Data structures
-- [ ] Week 4: Logic and functions
-- [ ] Week 5: File I/O and classes
-- [ ] Weeks 6-7: Data wrangling with Pandas
-- [ ] Weeks 8-9: Machine learning with Scikit-learn
-- [ ] Weeks 10-11: Deep learning with PyTorch
-- [ ] Week 12: ML integration
+- [x] Week 3: Data structures
+- [x] Week 4: Logic and functions
+- [x] Week 5: File I/O and classes
+- [x] Weeks 6-7: Data wrangling with Pandas
+- [x] Weeks 8-9: Machine learning with Scikit-learn
+- [x] Weeks 10-11: Deep learning with PyTorch
+- [x] Week 12: ML integration
