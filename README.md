@@ -21,6 +21,7 @@ This project is being developed as part of the Python & AI Fundamentals course. 
 - Python: 3.14
 - Environment: chat_manager (conda)
 - Editor: VS Code
+- SETUP.md and environment.yml included so that you can build from this repo
 
 ## Project Structure
 ai_chat_manager/
